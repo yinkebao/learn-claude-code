@@ -238,6 +238,8 @@ cd learn-claude-code
 pip install -r requirements.txt
 cp .env.example .env   # 编辑 .env 填入你的 ANTHROPIC_API_KEY
 
+source .venv/bin/activate ## 本地使用虚拟环境
+
 python agents/s01_agent_loop.py       # 从这里开始
 python agents/s12_worktree_task_isolation.py  # 完整递进终点
 python agents/s_full.py               # 总纲: 全部机制合一
